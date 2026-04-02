@@ -36,6 +36,10 @@ Then open:
 
 ```
 http://localhost:8080/
+
+## Deployed the project using Vercel
+
+Live Link: https://quantum-hackathon-lords-r3-qjh9jscr9-r3-s.vercel.app
 ```
 
 
